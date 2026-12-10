@@ -1,8 +1,8 @@
-# Builds the book with LuaLaTeX (via latexmk and .latexmkrc) and:
+# Builds both books (The Tao of Silica and Silicon Visions) with LuaLaTeX (via latexmk and .latexmkrc) and:
 #   - on a pushed tag (draft-* or v*): creates a GitHub release for that tag
-#     and attaches the PDF. draft-* tags are marked as pre-releases.
+#     and attaches both PDFs. draft-* tags are marked as pre-releases.
 #   - on a manual run (Actions tab → "Run workflow"): builds the PDF and
-#     uploads it as a downloadable build artifact, with no release.
+#     uploads them as a downloadable build artifact, with no release.
 #
 # Release a draft:
 #   git tag draft-2026-11-20
@@ -26,13 +26,13 @@ jobs:
     # Full TeX Live: LuaLaTeX, EB Garamond, memoir, pgfplots, tcolorbox, ...
     container: texlive/texlive:latest
     steps:
-      - name: Check out the book
+      - name: Check out the books
         uses: actions/checkout@v4
 
-      - name: Build the book
-        run: latexmk
+      - name: Build both books
+        run: latexmk   # .latexmkrc lists main.tex and silicon-visions.tex
 
-      - name: Name the PDF
+      - name: Name the PDFs
         id: pdf
         shell: bash
         run: |
@@ -41,22 +41,29 @@ jobs:
           else
             label="build-${GITHUB_SHA::7}"
           fi
-          file="The-Tao-of-Silica-${label}.pdf"
-          cp build/main.pdf "$file"
-          echo "file=$file" >> "$GITHUB_OUTPUT"
+          tao="The-Tao-of-Silica-${label}.pdf"
+          visions="Silicon-Visions-${label}.pdf"
+          cp build/main.pdf "$tao"
+          cp build/silicon-visions.pdf "$visions"
+          echo "tao=$tao" >> "$GITHUB_OUTPUT"
+          echo "visions=$visions" >> "$GITHUB_OUTPUT"
 
-      - name: Upload the PDF as a build artifact
+      - name: Upload the PDFs as a build artifact
         uses: actions/upload-artifact@v4
         with:
-          name: the-tao-of-silica-pdf
-          path: ${{ steps.pdf.outputs.file }}
+          name: book-pdfs
+          path: |
+            ${{ steps.pdf.outputs.tao }}
+            ${{ steps.pdf.outputs.visions }}
 
-      - name: Create the release and attach the PDF
+      - name: Create the release and attach the PDFs
         if: github.ref_type == 'tag'
         uses: softprops/action-gh-release@v2
         with:
-          name: The Tao of Silica — ${{ github.ref_name }}
-          files: ${{ steps.pdf.outputs.file }}
+          name: The Tao of Silica and Silicon Visions — ${{ github.ref_name }}
+          files: |
+            ${{ steps.pdf.outputs.tao }}
+            ${{ steps.pdf.outputs.visions }}
           prerelease: ${{ startsWith(github.ref_name, 'draft-') }}
           body: |
-            PDF of *The Tao of Silica*, built automatically from tag `${{ github.ref_name }}`.
+            PDFs of *The Tao of Silica* and *Silicon Visions*, built automatically from tag `${{ github.ref_name }}`.

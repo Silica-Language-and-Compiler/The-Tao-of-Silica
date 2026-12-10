@@ -25,7 +25,7 @@ Changing the order only means changing the `\input` lines in `main.tex`.
 - **The quotation rule (author's instruction).** The author is never quoted in
   chapter body text, whether from interviews or from their own documents.
   Paraphrase in the body; short quotes only in footnotes, with the source.
-  Full statements stay in `interviews/`. See the `ghostwriter` skill.
+  Full statements stay in `data/tao-of-silica/interviews/`. See the `ghostwriter` skill.
 - **Foreign-code crashes (author correction, 2026-11-13).** A recognised fault
   in C code running in a guarded dangerous actor ends *that actor only*; its
   supervisor restarts it, and the application carries on

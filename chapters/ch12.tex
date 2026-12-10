@@ -1,9 +1,9 @@
 % =====================================================================
 %  Chapter 12 — Principle: Connection (Speak Across Every Boundary)
-%  Map: research/chapter-map.md (Chapter 12)
+%  Map: data/tao-of-silica/research/chapter-map.md (Chapter 12)
 %  Shape: idea → origin → cost → what it opens up. Ideas, not how-to.
 %  Rule: the author is never quoted in body text; short quotes only in
-%  footnotes. Full statements live in interviews/.
+%  footnotes. Full statements live in data/tao-of-silica/interviews/.
 % =====================================================================
 \chaptersubtitle{Speak Across Every Boundary}
 \chapter{Connection}
@@ -58,7 +58,8 @@ exactly as a message from another machine would be: something may have changed
 it since it was written (Chapter~\ref{ch:memory}).
 
 The simplest connection Silica offers is documented as exactly that: no
-encryption, no identity. Secure exchange is being built on top of it, openly.
+encryption, no identity. Secure exchange is built on top of it, openly, in
+Project BEES (below).
 
 There is a second piece of honesty here. Beneath the language's own transport,
 the sockets that reach the network are still the operating system's, written
@@ -102,7 +103,13 @@ written in Erlang, Elixir, Gleam and LFE be compiled to Silica---had two Silica
 machines speaking Erlang's distribution protocol by November 2026. BEES's rule
 is modest and telling: make it possible, not easy, and ask Silica to change
 only where something would otherwise be impossible. The trust layer first built
-for BEAM\_SEMP is being rebuilt there, on Silica.
+for BEAM\_SEMP has been rebuilt there, on Silica, and is complete. Peers prove
+their identity to each other over mutually authenticated, encrypted
+connections; only peers that are known and permitted are admitted; and a peer
+that misbehaves falls under suspicion and can be quarantined. Silica machines on
+different operating systems now trust one another in this way across a real
+network.\footnote{Project BEES, \src{documents/trust.md}; the author confirmed
+TRUST complete, 2026-12-10.}
 
 BEES is older than Silica, at least as an idea, and it is one of the reasons
 Silica exists: no language could do what BEES needed well. As Silica grew and

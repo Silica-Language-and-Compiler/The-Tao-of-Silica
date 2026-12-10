@@ -15,7 +15,7 @@ The `ghostwriter` skill reads this before every session.
   quoted in chapter body text — not from interviews and not from the author's
   own documents. Body text paraphrases. Short quotes (a phrase or one
   sentence) may appear in footnotes with their source. Full statements are
-  kept here in `interviews/`.
+  kept here in `data/tao-of-silica/interviews/`.
 - Quoting other people (papers, standards bodies, the Erlang documentation) in
   the body is fine with attribution; epigraphs must not be the author's words.
 - Agent-recorded material from `.claude-memory` is not treated as the author's
