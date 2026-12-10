@@ -65,12 +65,16 @@ Every interview and every edit serves that.
 
 | Path | What it is |
 |---|---|
-| `research/*.md` | Notes extracted from the source projects, with citations and "Interview leads" sections. Primary question fuel. |
-| `research/chapter-map.md` | Which principles, history and themes belong to which chapter. |
+| `data/tao-of-silica/research/*.md` | Notes extracted from the source projects, with citations and "Interview leads" sections. Primary question fuel. |
+| `data/tao-of-silica/research/chapter-map.md` | Which principles, history and themes belong to which chapter. |
 | `chapters/chNN.tex` | Current chapter drafts. `% TODO-INTERVIEW:` comments mark gaps to fill. |
-| `interviews/progress.md` | Running coverage log: sessions held, per-chapter status, open threads. Create it if missing. |
-| `interviews/style.md` | Agreed voice and style decisions (first person or not, tone, terminology). Create it if missing. |
-| `interviews/sessions/YYYY-MM-DD-chNN-topic.md` | Transcripts of past sessions. |
+| `data/tao-of-silica/interviews/progress.md` | Running coverage log: sessions held, per-chapter status, open threads. Create it if missing. |
+| `data/tao-of-silica/interviews/style.md` | Agreed voice and style decisions (first person or not, tone, terminology). Create it if missing. |
+| `data/tao-of-silica/interviews/sessions/YYYY-MM-DD-chNN-topic.md` | Transcripts of past sessions. |
+
+The companion book *Silicon Visions* (possible futures) has its own skill,
+`/visions`, and its own data in `data/silicon-visions/`. Questions about the
+future that go beyond a principle chapter's *What it opens up* belong there.
 
 The original sources are outside this repo and can be consulted to check
 a fact or quote: `../silica` (especially `compiler/design_documents/`,
@@ -82,7 +86,7 @@ https://github.com/inter-erlang/SwErl.
 
 1. **Parse the argument.**
    - A chapter number (1–12) or topic: focus there.
-   - `status`: summarise `interviews/progress.md` (coverage per chapter, open
+   - `status`: summarise `data/tao-of-silica/interviews/progress.md` (coverage per chapter, open
      threads, suggested next session) and stop.
    - `weave N`: skip interviewing; go to step 6 for chapter N.
    - No argument: choose the chapter with the least interview coverage, or an
@@ -110,7 +114,7 @@ https://github.com/inter-erlang/SwErl.
      topic, or stop.
    - The author can stop at any time ("stop", "pause", "that's enough").
 6. **Close the session.**
-   - Update `interviews/progress.md`: date, chapter, questions asked, what was
+   - Update `data/tao-of-silica/interviews/progress.md`: date, chapter, questions asked, what was
      learned (3–6 bullets), new open threads, and facts to verify against the
      sources.
    - Propose how the material changes the chapter: which sections it fills and
@@ -149,13 +153,13 @@ interview answers *and* the author's own writing: design documents, the
 specification, READMEs, commit messages, slides and the 2024 article.
 
 - **Body text paraphrases.** Write what the author thinks and did in the book's
-  own prose, in the voice set in `interviews/style.md`. No quotation marks
+  own prose, in the voice set in `data/tao-of-silica/interviews/style.md`. No quotation marks
   around the author's words, no block quotes, no epigraphs from the author.
 - **Footnotes may quote, in small pieces.** A short phrase or a single sentence
   in a footnote, with its source (`interview, 2026-11-20` or a file path), is
   allowed to anchor a paraphrase. Keep these short; never a paragraph.
 - **Interview notes keep everything.** The full verbatim statements live in
-  `interviews/sessions/` transcripts and in `interviews/progress.md`. That is
+  `data/tao-of-silica/interviews/sessions/` transcripts and in `data/tao-of-silica/interviews/progress.md`. That is
   where the author's own words are kept.
 - Quoting *other* people (other authors, papers, standards bodies, the Erlang
   documentation) in the body is fine when it is attributed.

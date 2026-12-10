@@ -1,0 +1,61 @@
+% =====================================================================
+%  Silicon Visions — main file
+%  A companion to The Tao of Silica: possible futures for Silica, Project
+%  BEES and Silica extensions, across every kind of machine.
+%  Build:  latexmk silicon-visions.tex   (output: build/silicon-visions.pdf)
+%  Data (research notes, interviews): data/silicon-visions/
+% =====================================================================
+\documentclass[11pt,twoside,openright]{memoir}
+
+% ---- Book metadata (used on the cover, title page and PDF info) -----
+\newcommand*{\booktitle}{Silicon Visions}  % full title (PDF info, running heads)
+\newcommand*{\booktitletop}{Silicon}       % small first line on cover/title page
+\newcommand*{\booktitlemain}{Visions}      % large second line
+% TODO-AUTHOR: subtitle is provisional.
+\newcommand*{\booksubtitle}{Possible Futures for Silica, from Sensor to Server}
+\newcommand*{\bookauthor}{Anonymous}
+\newcommand*{\bookyear}{2026}
+
+\usepackage{taosilica}
+
+\setcoverimage{images/silicon-visions-cover.jpg}
+
+\begin{document}
+
+% ---- Cover ----------------------------------------------------------
+\makecover
+\cleardoublepage
+
+% ---- Front matter ---------------------------------------------------
+\frontmatter
+\titlingpageend{\clearpage}{\clearpage}
+\input{frontmatter/titlepage}   % shared with The Tao of Silica (uses the macros above)
+\input{frontmatter/copyright}   % shared
+\input{frontmatter/acknowledgments} % shared
+\tableofcontents*
+\listoffigures*
+\input{visions/frontmatter/preface}
+
+% ---- Main matter ----------------------------------------------------
+\mainmatter
+\part{Ways of Seeing}
+\input{visions/chapters/ch01}
+\input{visions/chapters/ch02}
+\part{Across the Machines}
+\input{visions/chapters/ch03}
+\input{visions/chapters/ch04}
+\input{visions/chapters/ch05}
+\input{visions/chapters/ch06}
+\input{visions/chapters/ch07}
+\input{visions/chapters/ch08}
+\input{visions/chapters/ch09}
+\part{The Living Ecosystem}
+\input{visions/chapters/ch10}
+\input{visions/chapters/ch11}
+\input{visions/chapters/ch12}
+\input{visions/chapters/ch13}
+
+% ---- Back matter ----------------------------------------------------
+\backmatter
+
+\end{document}
