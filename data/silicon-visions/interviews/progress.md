@@ -6,7 +6,7 @@ Running log kept by the `visions` skill.
 
 | Ch | Title | Sessions | Status |
 |---|---|---|---|
-| 1 | Seeing Forward | 1 | interviewed 2026-12-10; not yet woven |
+| 1 | Seeing Forward | 1 | woven 2026-12-10 (sections: Why imagine at all; The freedom that was hoped for; Who holds the hand; A house on the rock; Offered, not decreed; Vision, plan and fact) |
 | 2 | A Compass, Not a Map | 0 | stub |
 | 3 | The Smallest Machines | 0 | stub |
 | 4 | The Machines We Carry | 0 | stub |
@@ -112,3 +112,8 @@ To verify (others' words; body quotes allowed with attribution):
 - Berners-Lee: the web's decentralised design; Solid.
 - (Offered but not chosen: Kay 1972, Nelson 1974, Stallman 1985, Weiser 1991.)
 - The wise and foolish builders: Matthew 7:24–27.
+
+Woven (author approved): ch01, all six sections. Others' words paraphrased with
+cited sources (TODO-VERIFY on Bush, Licklider, Solid). Irony of sand/rock left
+as a TODO-INTERVIEW. Also, at the author's request, *The Tao of Silica* ch12
+updated: TRUST is complete.

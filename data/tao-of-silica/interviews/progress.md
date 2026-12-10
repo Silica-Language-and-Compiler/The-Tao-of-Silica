@@ -38,6 +38,11 @@ Running log kept by the `ghostwriter` skill.
   current. Rewritten as design intent; only the unused-value check (E1055)
   exists. Costs section adjusted.
 
+- 2026-12-10: TRUST is complete (author). Ch12 updated: the trust layer is no
+  longer "being rebuilt" in BEES but rebuilt and complete; secure exchange "is
+  built", not "being built". Source: project-bees `documents/trust.md` and git
+  log to 2026-11-23.
+
 ## Sessions
 
 ### 2026-11-13 — Chapter 1 (Why? and Why Not?) + voice
