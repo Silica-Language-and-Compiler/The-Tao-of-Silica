@@ -6,7 +6,7 @@ Running log kept by the `visions` skill.
 
 | Ch | Title | Sessions | Status |
 |---|---|---|---|
-| 1 | Seeing Forward | 0 | stub |
+| 1 | Seeing Forward | 1 | interviewed 2026-12-10; not yet woven |
 | 2 | A Compass, Not a Map | 0 | stub |
 | 3 | The Smallest Machines | 0 | stub |
 | 4 | The Machines We Carry | 0 | stub |
@@ -21,8 +21,8 @@ Running log kept by the `visions` skill.
 
 ## Open threads
 
-- **The Silica steering committee** (first mentioned 2026-12-10): who is on it,
-  how it decides, and how Barney hopes it will treat the book's visions.
+- **The Silica steering committee** (first mentioned 2026-12-10): hoped role
+  now answered (ch01 session); still open: who is on it and how it decides.
   Name members only with permission.
 
 - Threads carried over from *The Tao of Silica* that look forward: Organism and
@@ -53,4 +53,62 @@ Running log kept by the `visions` skill.
 
 ## Sessions
 
-(none yet)
+### 2026-12-10 — Chapter 1 (Seeing Forward)
+Transcript: `sessions/2026-12-10-ch01-seeing-forward.md`. 17 questions.
+
+Learned:
+- **Why a book of visions** (*vision*): Barney can't predict the future but hopes
+  for a bright one for computing *and* people; the Tao told where Silica came
+  from; this book holds the dreams of what would be possible.
+- **The person in the bright future** (*vision*): easily controls their computing;
+  knows it is secure; depends on no one for the computation in their life;
+  interacts with others in dramatically secure ways; accomplishes what *they*
+  want rather than what others make available; experiences the freedom earlier
+  computing leaders hoped for. Closest lineage: Berners-Lee, Bush, Licklider,
+  but Barney's vision is stronger: each person creates their own computational
+  environment, easily and securely, on hardware others make, bent to the user's
+  will and needs.
+- **Hardware is generic** (*vision*, reconciles with Tao ch11): hardware may be
+  specific and have strengths, but it must not determine how it is used. The
+  software field built the dependence: "we" decided to control the future of
+  computing in detail and made users dependent on us. Barney includes himself:
+  every application written for business carries the business's desires, with
+  users' desires reworked into them.
+- **The user as master of the studio** (*vision*; extends Tao ch06/ch08): the
+  software carries the user's intention; users become masters by leveraging
+  LLMs and other AI tools. Why Silica: other languages were built for humans and
+  LLMs are made to fit them; Silica is AI-friendly and human-readable, so tools
+  match users' intentions more closely and more securely.
+- **The rock** (*vision*): users know their system is secure because it is built
+  on a secure foundation; the parable of the wise man's house on the rock.
+  Silica with BEES is the rock (irony noted: silica is sand). With BEES and its
+  descendants, the utmost possible security can be accomplished; what those
+  descendants are can't be predicted.
+- **The steering committee and the root of the roots** (*vision*): the committee
+  as a light guiding hand and a repository of memory and wisdom: decisions made,
+  principles to follow; above all the founding concern for people. When a
+  principle would hurt people: **people, every time**; the purpose of all
+  computing is people and their goals, except someone who wants to control
+  others. The line: the organization's repos always increase security and
+  never reduce what someone can do. More control of the hardware is more
+  freedom; hiding the hardware reduces freedom and breeds dependence.
+- **Where Barney may be wrong** (*vision*): LLMs may not prove viable for
+  ordinary people to generate quality software in Silica, though Barney doubts
+  it.
+
+New open threads:
+- Who are "we" in the software field, concretely: a scene of dependence being
+  built (Barney gave the principle, not a scene).
+- BEES's descendants: what "utmost possible security" asks of them.
+- The name: silica is sand, yet the rock. Ask whether Barney wants that irony
+  in the book.
+- If LLMs prove not viable for ordinary people: what then for the vision?
+
+To verify (others' words; body quotes allowed with attribution):
+- Bush, "As We May Think", *The Atlantic*, July 1945 (memex).
+- Licklider, "Man-Computer Symbiosis", 1960; Licklider & Taylor, "The
+  Computer as a Communication Device", 1968.
+- Engelbart, "Augmenting Human Intellect: A Conceptual Framework", 1962.
+- Berners-Lee: the web's decentralised design; Solid.
+- (Offered but not chosen: Kay 1972, Nelson 1974, Stallman 1985, Weiser 1991.)
+- The wise and foolish builders: Matthew 7:24–27.
