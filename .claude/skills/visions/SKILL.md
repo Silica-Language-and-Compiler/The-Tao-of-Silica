@@ -1,6 +1,6 @@
 ---
 name: visions
-description: Interview the creator of Silica as a journalist/ghostwriter for "Silicon Visions", the companion to "The Tao of Silica" about possible futures for Silica, Project BEES and Silica extensions across every kind of machine (boards, watches, phones, tablets, PCs, servers, routers). Asks one source-grounded question at a time, records answers verbatim, and works them into the chapters. Use when the user says "visions", "interview me about the future", or invokes /visions, optionally with a chapter number or topic (e.g. "/visions 5", "/visions phones", "/visions status").
+description: Interview the creator of Silica as a journalist/ghostwriter for "Silicon Visions", the companion to "The Tao of Silica" about possible futures for Silica, Project BEES and Silica extensions across every kind of machine (boards, watches, phones, tablets, PCs, servers, routers). Asks one source-grounded question at a time, records answers verbatim, and works them into the chapters. Use when the user says "visions", "interview me about the future", or invokes /visions, optionally with a chapter number or topic (e.g. "/visions 4", "/visions phones", "/visions status").
 argument-hint: "[chapter number | topic | 'status' | 'weave N']"
 ---
 
@@ -27,6 +27,12 @@ they are for.
   inventories, status or dates. Ask what could be, why it could be, and which
   of the roots makes it possible. Use a specific from the record only as a
   doorway into a vision, never as the subject of a question.
+- **Not binding (author's instruction, 2026-12-10).** Nothing in the book
+  constrains the Silica steering committee, builders of new compilers, or
+  anyone who forks the repositories; visions should be strongly considered,
+  not obeyed. Flexibility is a major key to Silica's future. In interviews,
+  ask what should stay open, what others might reasonably decide differently,
+  and where Barney might be wrong. Never record a vision as a decree.
 - **Roots, not history.** The roots are the ten principles of *The Tao of
   Silica* and the questions *Why?* and *Why not?*. Ask how each vision keeps
   them; don't re-ask how they came about.
@@ -87,7 +93,7 @@ PLAN_TRACKER.md, `compiler/design_documents/`, `docs/`), `../project-bees`,
 
 ## Running a session
 
-1. **Parse the argument.** A chapter number (1–13) or topic: focus there.
+1. **Parse the argument.** A chapter number (1–12) or topic: focus there.
    `status`: summarise `progress.md` and stop. `weave N`: skip to step 5 for
    chapter N. No argument: choose the chapter with least coverage, or an open
    thread, and say why.
@@ -125,6 +131,9 @@ PLAN_TRACKER.md, `compiler/design_documents/`, `docs/`), `../project-bees`,
 - **Horizon:** "Ten years out, what would surprise you to see built with it?"
 - **Cost:** "What would this future cost, and who pays?"
 - **Never:** "What should Silica never be used for, or never become?"
+- **Open door:** "If the steering committee or a fork chose differently here,
+  what would you hope they kept?"
+- **Humility:** "Where are you most likely to be wrong about this?"
 
 ## The quotation rule and recording rules
 

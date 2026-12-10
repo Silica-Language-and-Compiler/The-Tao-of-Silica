@@ -21,6 +21,20 @@ that the new work follow that book's voice (2026-12-10).
 
 ## Rules specific to this book
 
+- **Not binding; flexibility is key (author's instruction, 2026-12-10).**
+  Nothing in this work constrains the Silica steering committee, anyone who
+  builds a new compiler, or anyone who forks the repositories. The visions
+  should be strongly considered, but they are not a mandate. Barney cannot
+  predict what will happen, so flexibility must be a major key to Silica's
+  future. Consequences:
+  - The book says this plainly at the start (preface and Chapter 1) and does
+    not contradict it later: no "Silica will", "must" or "shall" about the
+    future; visions are offered, not decreed.
+  - Flexibility is a theme in every chapter: what should stay open, what others
+    may decide differently, where Barney may be wrong.
+  - What stays fixed is the roots (the principles), and even those are offered
+    as a compass, not a map.
+
 - **Vision, not specifics (author's instruction, 2026-12-10).** This work does not
   focus on specifics. It is a vision of what Silica could accomplish and what it
   could be, and of how it keeps true to its roots while looking forward, not

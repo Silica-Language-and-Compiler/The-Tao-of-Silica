@@ -61,7 +61,7 @@ The PDFs are not committed to the repository; they live on the release page.
 |---|---|
 | `silicon-visions.tex` | Book metadata and chapter order |
 | `visions/frontmatter/preface.tex` | Preface |
-| `visions/chapters/ch01.tex` – `ch13.tex` | Part I (1–2, ways of seeing), Part II (3–9, across the machines), Part III (10–13, the living ecosystem) |
+| `visions/chapters/ch01.tex` – `ch12.tex` | Part I (1–2, roots that reach forward), Part II (3–8, what Silica could accomplish, across every kind of machine), Part III (9–12, what Silica could be) |
 | `images/silicon-visions-cover.jpg` | Cover image (a solid colour stands in until it exists) |
 | `data/silicon-visions/research/` | Research notes on the Silica roadmap, BEES and to-silica, extensions and Organism, plus `chapter-map.md` |
 | `data/silicon-visions/interviews/` | Interview transcripts (`sessions/`), `progress.md` and `style.md` |
@@ -90,8 +90,10 @@ approval works them into the chapters.
 text. Body text paraphrases; short quotes go only in footnotes; full statements
 stay in `data/<book>/interviews/`.
 
-**Vision, plan, fact (*Silicon Visions*):** every claim about the future says
-whether it is built, planned, or imagined.
+**Silicon Visions** is a vision, not a set of specifics. It is offered, not
+decreed: nothing in it binds the Silica steering committee, new compilers or
+forks. Every claim about the future says whether it is built, planned, or
+imagined.
 
 Markers in the chapter sources: `% TODO-INTERVIEW:` (a gap to fill by interview)
 and `% TODO-VERIFY:` (a fact or agent-recorded statement to confirm).
