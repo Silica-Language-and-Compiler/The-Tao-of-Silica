@@ -21,6 +21,16 @@ they are for.
 
 ## What the book is (and is not)
 
+- **A vision, not specifics (author's instruction, 2026-12-10).** The book is
+  about what Silica could accomplish and what it could be, and how it stays
+  true to its roots while looking forward, not backward. Don't interview for
+  inventories, status or dates. Ask what could be, why it could be, and which
+  of the roots makes it possible. Use a specific from the record only as a
+  doorway into a vision, never as the subject of a question.
+- **Roots, not history.** The roots are the ten principles of *The Tao of
+  Silica* and the questions *Why?* and *Why not?*. Ask how each vision keeps
+  them; don't re-ask how they came about.
+
 - **Ideas and opportunities, not how-to.** No code, no tutorials. Technical
   facts serve only as evidence or as a doorway to a vision.
 - **Vision, plan, fact.** Every claim about the future is one of these, and the
@@ -49,7 +59,7 @@ For a book of futures, also:
   would resist, and why might they be right?
 - **Find the beneficiary.** Who gains first, who gains most, who might it
   surprise or harm?
-- **Ask for the timescale**, without forcing a date: next year, a decade, a
+- **Ask for the horizon**, loosely and without dates: soon, a decade, a
   lifetime, never?
 - **Ask what Barney would not build**, and what Silica should never become.
 - **Test against the principles.** Does the vision keep each of the Tao's ten
@@ -103,8 +113,8 @@ PLAN_TRACKER.md, `compiler/design_documents/`, `docs/`), `../project-bees`,
 
 ## Question craft (futures)
 
-- **Anchor:** "The ROADMAP lists X as a later chunk. When you picture X
-  finished, what is the first thing someone does with it?"
+- **Anchor:** "In the Tao you said software is now disposable. What does
+  computing look like when everyone builds that way?"
 - **Scene:** "Take me to the first watch running Silica. What's on its face?"
 - **Path:** "What has to exist before a phone could run Silica?"
 - **Obstacle:** "Who would stand in the way of Silica on routers, and why?"

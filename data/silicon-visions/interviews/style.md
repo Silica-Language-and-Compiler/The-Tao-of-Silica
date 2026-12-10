@@ -21,6 +21,19 @@ that the new work follow that book's voice (2026-12-10).
 
 ## Rules specific to this book
 
+- **Vision, not specifics (author's instruction, 2026-12-10).** This work does not
+  focus on specifics. It is a vision of what Silica could accomplish and what it
+  could be, and of how it keeps true to its roots while looking forward, not
+  backward. Consequences:
+  - No inventories of features, boards, benchmarks, commits or dates. A specific
+    appears only when it is the clearest way to make a vision believable, and
+    then briefly, as a glimpse, not a report.
+  - History is not retold; *The Tao of Silica* holds it. The roots appear as the
+    principles that stay fixed while everything else changes, and each vision
+    is tested against them.
+  - The research notes are background for the interviewer, not material to
+    summarise in the chapters.
+
 - **Purpose (author's instruction, 2026-12-10).** Capture Barney's own view of
   possible futures for Silica, Project BEES and Silica extensions, across every
   kind of computing: boards and embedded systems, watches, phones, tablets,
@@ -35,9 +48,9 @@ that the new work follow that book's voice (2026-12-10).
   author's interviews. Where the record implies a possibility the author has not
   spoken to, it is marked `% TODO-INTERVIEW` and is not printed as the author's
   view.
-- **Shape of a machine chapter (Part II):** where it stands today → the vision →
-  what stands in the way → what it would cost → who it is for → what it opens
-  up.
+- **Shape of a chapter:** the vision → how it stays true to the roots → what
+  stands in the way, and what it would ask of people → who it is for → what it
+  opens up. No "where it stands today" section.
 
 ## Decided
 
