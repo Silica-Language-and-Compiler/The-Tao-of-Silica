@@ -6,21 +6,121 @@
 %  - Offered, not decreed: binds no steering committee, compiler or fork.
 %  - Say whether each claim is fact, plan or vision.
 %  - The author is never quoted in body text; short quotes only in footnotes.
+%  Woven from: data/silicon-visions/interviews/sessions/2026-12-10-ch02-compass.md
 % =====================================================================
 \chaptersubtitle{The Roots That Stay Fixed}
 \chapter{A Compass, Not a Map}
 \label{ch:compass}
 
-% DRAFT STUB — to be filled by interview.
+A map tells a traveller where to go. A compass only tells them which way they
+are facing, and leaves the route to them. Barney offers Silica's principles in
+the second way. The previous chapter found, beneath them, a concern for people.
+This chapter asks what in Silica is meant to hold as everything else changes,
+and what is meant to change.
 
 \section{What stays fixed}
 
-% TODO-INTERVIEW: the principles as what holds while everything else changes.
+\emph{The Tao of Silica} described ten principles: honesty, transparency,
+independence, resilience, predictability, simplicity, accountability, rigor,
+fidelity and connection. Asked which of them would survive the machines of the
+coming decades, Barney will not choose. None of them, in Barney's view, could be
+given up without harming people, because each one helps people trust the
+software they make and the software they use.\footnote{Interview, 2026-12-10.
+Trust here is meant in its ordinary sense, not the TRUST protocol of
+Project BEES (Chapter~\ref{ch:bees}).}
+
+The principles are therefore the fixed part of Barney's vision. But they are
+fixed in the way a compass is fixed, as a direction rather than a road, and
+beneath them, as Chapter~\ref{ch:seeing} found, is the one thing that outranks
+them: the people they serve.
+
+\section{Where the compass bends}
+
+If the principles hold, the flexibility that Barney regards as one of the keys
+to Silica's future has to live somewhere else. Barney places it in two places:
+the interfaces through which programs use the language and its libraries, and
+the quality of the encryption that protects them.
+
+Interfaces first. For decades, the managers of programmers and engineers have
+repeated some version of the same advice: if it isn't broken, don't fix it.
+Barney believes that advice has done real harm. It produced the habit of
+backward compatibility, which in Barney's opinion has strangled forward
+progress by keeping the industry looking backward rather than forward. And it
+produced deprecation without end: features marked for removal and never
+removed, kept alive by pressure from managers and sometimes from users. In
+long-lived languages such as Java and C++, Barney points out, some of those
+warnings are very old indeed. Several methods of Java's original date class
+were marked deprecated in 1997 and are still present in Java today, nearly
+thirty years later.\footnote{\code{java.util.Date}, for example
+\code{getYear()}: ``Deprecated. As of JDK version 1.1'' (JDK 1.1, 1997); the
+methods remain in the OpenJDK 25 API documentation.} In C++, the
+\code{strstream} facility was deprecated in the very first standard, in 1998,
+and was removed only in the standard prepared for 2026.\footnote{ISO C++
+proposal P2867R2, \emph{Remove Deprecated strstreams From C++26} (2024),
+\src{https://wg21.link/p2867}.}
+
+Barney's view is that AI models have removed the reason for all of this. With
+them, an interface can be changed substantially, and the programs that depend
+on it can be changed to match, readily. Backward compatibility, in Barney's
+view, is no longer needed.\footnote{``Backwards compatability is no longer
+needed.'' Interview, 2026-12-10.}
+
+What of the person from Chapter~\ref{ch:seeing}, whose system was built for them
+by an AI? When an interface beneath them changes, they take the newest compiler
+and ask their AI to update their code. Done regularly, each update is small.
+There is never a great backlog of changes to make at once, and so never a
+reason to stay behind.
+
+% TODO-INTERVIEW: regular small updates assume someone keeps up. What of
+%   devices left in the field for years (embedded systems)? (open thread)
+
+Encryption is the second place, and for a different reason. The contest
+between those who design encryption and those who would break it, Barney says,
+will never end. It resembles the rivalry of nations trying to outdo one another
+in the number and kind of their weapons. Whatever encryption protects people
+today may not protect them tomorrow, so which encryption is used has to remain
+free to change.
 
 \section{Why and why not, looking forward}
 
-% TODO-INTERVIEW: the two questions turned on the future.
+Silica began, \emph{The Tao of Silica} recounts, with the question \emph{why?}
+asked of accepted practice. Barney hopes that question will one day be turned on
+Silica itself, and names the place it might cut deepest: the actors, the
+independent workers at the heart of the language. Why are they the way they
+are? Is there a better way? Barney does not raise the question because something
+about the actors is known to be wrong. It is raised because, in Barney's view,
+there is always a better way to accomplish anything people conceive.
+
+The second question, \emph{why not?}, is the one that decides to build. Asked
+what \emph{why not?} Barney would most like to see asked, Barney offers one example:
+why not build large boards, rather than the machines we now call computers?
+On a board, adding software is easy: it goes in through a port built for the
+purpose. Making one's own software the only software running on a computer,
+with no operating system beneath it, is, in Barney's view, unnecessarily
+difficult. And when a person's software is the only software on the machine,
+that person controls what the device does. They have the greatest freedom
+possible, and are not limited to what someone else, or some business, allows
+them to do. Chapter~\ref{ch:desk} returns to this idea.
 
 \section{Room to disagree}
 
-% TODO-INTERVIEW: what others may rightly do differently, and how the roots survive it.
+Suppose someone did find a better way than actors, and built it into a fork of
+the language. Would it still be Silica? Barney does not mind whether it is. What
+matters is whether it is better, either in general or for some particular
+purpose. Silica is not about credit. When better ideas are found, whether better
+implementations or anything else, Barney's hope is that Silica adopts
+them.\footnote{``Credit isn't what silica is about.'' Interview, 2026-12-10.}
+
+The community Barney imagines is therefore not bound to one compiler. A whole
+set of compilers, related by what they share rather than by where they came
+from, fits Barney's vision. Nor is anyone meant to be bound to the community.
+People join freely, and choose to stay in order to help others. Asked what holds
+such a group together, Barney declines the word family: it is an association of
+good people, with similar goals, and those goals lift people up.
+
+That is the sense in which the principles are a compass and not a map. They say
+which way is up. They do not say who may walk, which road to take, or what the
+traveller must be called on arrival.
+
+% TODO-INTERVIEW: how the association decides which better thing to adopt, and
+%   how that sits with the steering committee as a light guiding hand.
