@@ -49,9 +49,15 @@ progress by keeping the industry looking backward rather than forward. And it
 produced deprecation without end: features marked for removal and never
 removed, kept alive by pressure from managers and sometimes from users. In
 long-lived languages such as Java and C++, Barney points out, some of those
-warnings are very old indeed.
-% TODO-VERIFY: if a concrete example of an old, still-present deprecation in
-%   Java or C++ is to be cited, find and source it.
+warnings are very old indeed. Several methods of Java's original date class
+were marked deprecated in 1997 and are still present in Java today, nearly
+thirty years later.\footnote{\code{java.util.Date}, for example
+\code{getYear()}: ``Deprecated. As of JDK version 1.1'' (JDK 1.1, 1997); the
+methods remain in the OpenJDK 25 API documentation.} In C++, the
+\code{strstream} facility was deprecated in the very first standard, in 1998,
+and was removed only in the standard prepared for 2026.\footnote{ISO C++
+proposal P2867R2, \emph{Remove Deprecated strstreams From C++26} (2024),
+\src{https://wg21.link/p2867}.}
 
 Barney's view is that AI models have removed the reason for all of this. With
 them, an interface can be changed substantially, and the programs that depend

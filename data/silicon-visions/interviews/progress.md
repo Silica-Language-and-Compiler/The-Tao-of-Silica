@@ -159,8 +159,10 @@ New open threads:
   years (e.g. embedded devices in the field)?
 
 To verify:
-- "Oldest still-existing deprecation" in Java and C++: the author's example;
-  find a concrete one if it is to be cited.
+- ~~"Oldest still-existing deprecation" in Java and C++~~ VERIFIED 2026-12-10:
+  `java.util.Date` methods (e.g. `getYear()`) deprecated as of JDK 1.1 (1997),
+  still in the OpenJDK 25 API; C++ `strstream` deprecated in C++98, removed in
+  C++26 by P2867R2. Cited in ch02 footnotes.
 
 Woven (author approved): ch02, four sections (new: Where the compass bends).
 Large boards introduced briefly, with a pointer to Ch 5.
