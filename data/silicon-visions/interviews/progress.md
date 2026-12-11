@@ -7,7 +7,7 @@ Running log kept by the `visions` skill.
 | Ch | Title | Sessions | Status |
 |---|---|---|---|
 | 1 | Seeing Forward | 1 | woven 2026-12-10 (sections: Why imagine at all; The freedom that was hoped for; Who holds the hand; A house on the rock; Offered, not decreed; Vision, plan and fact) |
-| 2 | A Compass, Not a Map | 1 | interviewed 2026-12-10; not yet woven |
+| 2 | A Compass, Not a Map | 1 | woven 2026-12-10 (sections: What stays fixed; Where the compass bends; Why and why not, looking forward; Room to disagree) |
 | 3 | The Smallest Machines | 0 | stub |
 | 4 | The Machines We Carry | 0 | stub |
 | 5 | The Machines We Sit Before | 0 | stub (large boards material from ch02 session) |
@@ -161,3 +161,6 @@ New open threads:
 To verify:
 - "Oldest still-existing deprecation" in Java and C++: the author's example;
   find a concrete one if it is to be cited.
+
+Woven (author approved): ch02, four sections (new: Where the compass bends).
+Large boards introduced briefly, with a pointer to Ch 5.
