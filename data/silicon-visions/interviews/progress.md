@@ -8,7 +8,7 @@ Running log kept by the `visions` skill.
 |---|---|---|---|
 | 1 | Seeing Forward | 1 | woven 2026-12-10 (sections: Why imagine at all; The freedom that was hoped for; Who holds the hand; A house on the rock; Offered, not decreed; Vision, plan and fact) |
 | 2 | A Compass, Not a Map | 1 | woven 2026-12-10 (sections: What stays fixed; Where the compass bends; Why and why not, looking forward; Room to disagree) |
-| 3 | The Smallest Machines | 0 | stub |
+| 3 | The Smallest Machines | 1 | interviewed 2026-12-11 (water); weave proposed |
 | 4 | The Machines We Carry | 0 | stub |
 | 5 | The Machines We Sit Before | 0 | stub (large boards material from ch02 session) |
 | 6 | The Machines We Share | 0 | stub |
@@ -166,3 +166,47 @@ To verify:
 
 Woven (author approved): ch02, four sections (new: Where the compass bends).
 Large boards introduced briefly, with a pointer to Ch 5.
+
+### 2026-12-11 — Chapter 3 (The Smallest Machines)
+Transcript: `sessions/2026-12-11-ch03-smallest-machines.md`. 5 questions.
+
+Learned:
+- **Water, decided locally** (*vision*): clean water is scarce in many places
+  and governments often can't provide it. Why must it be centralized? Each
+  location could watch over its own spigots and supplies and decide what to do
+  with its own water: local solutions to local problems, worked out with
+  chemists and biologists. Homes could work together to find holes in the pipes,
+  which both lose and contaminate water, so repairs are faster and weak pipes
+  are replaced sooner. Beyond that: who knows; people's imagination is
+  unbounded.
+- **Problem-solving as untapped resource** (*vision*): people's problem-solving
+  is among the earth's largest untapped resources; using it for oneself and
+  one's neighbors is the essence of self-reliance. Tools people build are most
+  of what's needed, not all of it; others help by sharing.
+- **Built together, from abundance** (*vision*): the village builds the tools
+  together, not one person. What they need to know: that problems can happen.
+  What they need in hand: simple sensors and cheap computational devices, which
+  already exist if people share from their abundance. Wealth and power gathered
+  are fleeting; lifting others and sharing changes the world and helps every
+  later generation of a family: millions and billions of people.
+- **The deep ethos of open source** (*vision*): it is sharing to improve the
+  lives of others, not bragging rights, power or esteem.
+- **Why village projects die, and the remedy** (*vision*): they are dreamed up
+  by people who don't live there, built with tools not available there, and
+  depend on support from people not there. The remedy is sharing knowledge and
+  sharing production: the means to make boards and sensors, if not in every
+  village then nearby in the same country or region. Silica is one of the
+  tools available there.
+
+New open threads:
+- What stands in the way of decentralized water: utilities, governments,
+  vendors; safety standards and accountability when water makes people sick.
+- A sensor on every spigot is also a watcher: what Silica should never become
+  on small machines (privacy, control).
+- Field devices that are never updated (carried from ch02).
+- Farming, electricity, transportation: not yet discussed.
+- How Silica's particular roots (readable code, no hidden behavior, no cloud
+  dependence, PQC on boards) make it fit to be a "tool available there":
+  Barney answered at the level of ethos; the technical link is untouched.
+
+To verify: none (no outside facts cited).
