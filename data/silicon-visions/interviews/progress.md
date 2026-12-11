@@ -7,10 +7,10 @@ Running log kept by the `visions` skill.
 | Ch | Title | Sessions | Status |
 |---|---|---|---|
 | 1 | Seeing Forward | 1 | woven 2026-12-10 (sections: Why imagine at all; The freedom that was hoped for; Who holds the hand; A house on the rock; Offered, not decreed; Vision, plan and fact) |
-| 2 | A Compass, Not a Map | 0 | stub |
+| 2 | A Compass, Not a Map | 1 | interviewed 2026-12-10; not yet woven |
 | 3 | The Smallest Machines | 0 | stub |
 | 4 | The Machines We Carry | 0 | stub |
-| 5 | The Machines We Sit Before | 0 | stub |
+| 5 | The Machines We Sit Before | 0 | stub (large boards material from ch02 session) |
 | 6 | The Machines We Share | 0 | stub |
 | 7 | The Space Between | 0 | stub |
 | 8 | Beyond the Processor | 0 | stub |
@@ -117,3 +117,47 @@ Woven (author approved): ch01, all six sections. Others' words paraphrased with
 cited sources (TODO-VERIFY on Bush, Licklider, Solid). Irony of sand/rock left
 as a TODO-INTERVIEW. Also, at the author's request, *The Tao of Silica* ch12
 updated: TRUST is complete.
+
+### 2026-12-10 (second) — Chapter 2 (A Compass, Not a Map)
+Transcript: `sessions/2026-12-10-ch02-compass.md`. 12 questions.
+
+Learned:
+- **All ten principles hold** (*vision*): none could go without harming people;
+  each helps people trust (in the ordinary sense, not the TRUST protocol) the
+  software they make and use.
+- **Where flexibility lives** (*vision*): in the API and in the quality of the
+  encryption. "If it isn't broke, don't fix it" produced backward compatibility,
+  which has strangled forward progress (looking backward, not forward), and
+  decades-old deprecations in Java, C++ and others. With LLMs, large API
+  changes can be made and reacted to readily: backward compatibility is no
+  longer needed. The user's side: take the newest compiler, tell their AI to
+  update the code, regularly, so there are never huge multi-changes.
+- **Encryption** (*vision*): the contest between encryptors and unwanted
+  decryptors never ends, like an arms race between countries; so which
+  encryption is used must stay flexible.
+- **Nothing beyond the question, not even actors** (*vision*): the *Why?* Barney
+  hopes someone asks of Silica: why are the actors the way they are, and is there
+  a better way? There is always a better way to do anything people conceive.
+- **Not credit, a better solution** (*vision*): a fork that replaces actors needn't
+  be called Silica; what matters is whether it is better, generally or for a
+  niche. Silica should adopt better things when found. A family of compilers is
+  within the vision. The community is not bound by a compiler and binds no one:
+  people join freely and choose to stay to help others. Barney's correction: not
+  a family but **an association of good people with goals that uplift people**.
+- **The *Why not?*: large boards instead of computers** (*vision*): on a board you
+  add software through the built-in port; making your software the only
+  software on a computer (no OS) is unnecessarily difficult. Being the only
+  software running means control of the device, maximal freedom, not limited to
+  what someone else or a business allows. (Also feeds Ch 5.)
+
+New open threads:
+- "Large boards": what such a machine is, who would make it, and what it would
+  take (Ch 5).
+- How the association decides which "better thing" to adopt, and how that sits
+  with the steering committee as a light guiding hand.
+- Regular small updates assume people keep up: what of systems left alone for
+  years (e.g. embedded devices in the field)?
+
+To verify:
+- "Oldest still-existing deprecation" in Java and C++: the author's example;
+  find a concrete one if it is to be cited.
